@@ -25,6 +25,31 @@ updates:
     commit-message:
       prefix: build
       include: scope
+    ignore:
+      # Stay on .NET 10 until we intentionally migrate to .NET 11.
+      - dependency-name: "Microsoft.AspNetCore.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.Bcl.AsyncInterfaces"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.Extensions.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.OpenApi"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.SourceLink.GitHub"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Serilog.AspNetCore"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "System.*"
+        update-types: ["version-update:semver-major"]
+      # Deliberately held-back majors (license, compiler baseline, or test-framework coupling).
+      - dependency-name: "FluentAssertions"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.CodeAnalysis.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Verify.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "xunit.*"
+        update-types: ["version-update:semver-major"]
     groups:
       nuget:
         patterns: ["*"]
@@ -38,3 +63,7 @@ updates:
     commit-message:
       prefix: build
       include: scope
+    ignore:
+      # Stay on .NET 10 SDK until we intentionally migrate to .NET 11.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]

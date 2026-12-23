@@ -22,9 +22,9 @@
       },
       "FluentValidation": {
         "type": "Direct",
-        "requested": "[12.1.1, )",
-        "resolved": "12.1.1",
-        "contentHash": "EPpkIe1yh1a0OXyC100oOA8WMbZvqUu5plwhvYcb7oSELfyUZzfxV48BLhvs3kKo4NwG7MGLNgy1RJiYtT8Dpw=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "DR3lFbdnKucaaj1/8zMNOACMz/64igzox1yVZSFVsLxYB5mxAB+wFP1WZ8fjwrZnbU1KA1DoMzHKYKxUfuZ4wQ=="
       },
       "BenchmarkDotNet.Annotations": {
         "type": "Transitive",
@@ -116,7 +116,7 @@
         "type": "Project",
         "dependencies": {
           "Microsoft.Bcl.HashCode": "[6.0.0, )",
-          "Ulid": "[1.4.1, )"
+          "Ulid": "[2.0.1, )"
         }
       },
       "light.portableresults.aspnetcore.minimalapis": {
@@ -167,9 +167,9 @@
       },
       "Ulid": {
         "type": "CentralTransitive",
-        "requested": "[1.4.1, )",
-        "resolved": "1.4.1",
-        "contentHash": "V6crLJ8a29raWeNwxYGfH9RTKA3H0nR0D9LAGzN3KtEsbiiaWkUjDor6OT5Oz7pxCK+NaY2hu2FLoYEOa8oCkA=="
+        "requested": "[2.0.1, )",
+        "resolved": "2.0.1",
+        "contentHash": "pOIsBPg8uzB0KO0z0XcqjOaxlj4GGGX/iTPN1uKV+b8qsl7Rv2Gyc6RFR/QSRZdOOdVST74J/BGzNqbs0cKdrg=="
       }
     }
   }
